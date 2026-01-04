@@ -1,7 +1,6 @@
 {
     "manifest_version": 3,
-    "name": "Extension",
-    "description": "Fresh Extension",
+    "name": "OopBuy QC Tool",
     "version": "1.0.0",
     "icons": {
         "48": "icons/48.png",
@@ -18,12 +17,18 @@
     "permissions": [
         "tabs",
         "storage",
-        "activeTab"
+        "activeTab",
+        "scripting"
+    ],
+    "host_permissions": [
+        "https://oopbuy.com/*",
+        "https://apilecimy.vercel.app/*"
     ],
     "content_scripts": [
         {
             "matches": [
-                "<all_urls>"
+                "<all_urls>",
+                "https://oopbuy.com/goods/details*"
             ],
             "js": [                
                 "assets/js/jquery-3.4.1.min.js",
